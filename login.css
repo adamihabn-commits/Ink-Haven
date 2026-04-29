@@ -1,0 +1,409 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color:#213C51;
+}
+.page-login {
+width: 420px;
+background-color: transparent;
+color: aliceblue;
+border: 2px solid rgba(225, 225, 225, 0.5);
+backdrop-filter: blur(10px);
+padding: 30px 40px;
+border-radius: 20px;
+}
+.page-login h1 {
+    font-size: 36px;
+    text-align: center;
+}
+a{
+    /* بيشيل الخط التحت اللينكات  */
+    text-decoration: none;
+   /* لون الاسم  */
+    color:rgb(220, 10, 213);
+    font-size: 20px;
+
+}
+.page-login .input-login{
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+.input-login input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    outline: none;
+    border: 2px solid rgba(225, 225, 255, 0.2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: #ffffff;
+    padding: 20px 20px 20px 20px;
+}
+.input-login input:focus {
+    border-color: rgb(220, 10, 213);
+    box-shadow: 0 0 5px rgb(220, 10, 213);
+}
+.input-login input::placeholder {
+
+    color:rgba(255,255,255,0.7);
+}
+.page-login .Remember-login {
+
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin: -15px 0 15px;
+
+}
+.Remember-login label input {
+    accent-color: #fff;
+    margin-right: 5px;
+}
+.page-login .btn {
+    width: 100%;
+    height: 45px;
+    background-color: #ffffff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+.page-login .Register {
+    font-size: 15px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+/* تنسيق حاوية الفورم الشفافة */
+.auth-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 15px;
+    width: 400px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: rgb(220, 10, 213);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.auth-btn:hover {
+    background: rgb(3, 234, 42);
+    transition: 0.3s;
+}
+
+.password-requirements {
+    text-align: left;
+    font-size: 12px;
+    margin-top: 15px;
+    color: #ccc;
+}
+
+.password-requirements ul {
+    list-style-type: circle;
+    padding-left: 20px;
+}*/
+ 
+
+/* Reset + font */
+/* =========================
+   GLOBAL RESET + THEME
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #213C51);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* =========================
+   HEADER (same vibe as homepage)
+========================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    backdrop-filter: blur(10px);
+    background: rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.Logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: rgb(220, 10, 213);
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.navigation a {
+    margin-left: 18px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: rgb(220, 10, 213);
+}
+
+/* underline animation */
+.navigation a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: rgb(220, 10, 213);
+    transition: 0.3s;
+}
+
+.navigation a:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   PAGE TITLE
+========================= */
+.page-title {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   MAIN IMAGE
+========================= */
+.page-image {
+    display: block;
+    margin: 25px auto;
+    width: 220px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* =========================
+   TWO COLUMN LAYOUT
+========================= */
+.two-col {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* =========================
+   GLASS CARDS (MODERN LOOK)
+========================= */
+.card {
+    width: 420px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 30px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================
+   FORM STYLING
+========================= */
+.form-group {
+    margin: 18px 0;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.05);
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input::placeholder {
+    color: rgba(255,255,255,0.4);
+}
+
+.form-group input:focus {
+    border-color: rgb(220, 10, 213);
+    box-shadow: 0 0 12px rgba(220,10,213,0.5);
+}
+
+/* =========================
+   BUTTONS (MODERN NEON STYLE)
+========================= */
+.btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(90deg, rgb(220,10,213), #7a00ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(220,10,213,0.3);
+}
+
+.btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 25px rgba(220,10,213,0.6);
+}
+
+/* cancel button */
+.btn-outline {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255,0.4);
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #213C51;
+}
+
+/* =========================
+   SIDE CONTENT
+========================= */
+.small-img {
+    width: 100%;
+    border-radius: 15px;
+    margin: 15px 0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.info-list {
+    padding-left: 18px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.8);
+}
+
+/* =========================
+   TABLE MODERN STYLE
+========================= */
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    font-size: 13px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+th {
+    background: rgba(220,10,213,0.2);
+    color: white;
+}
+
+/* =========================
+   LINKS
+========================= */
+.text-link {
+    color: rgb(220, 10, 213);
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .two-col {
+        padding: 20px;
+    }
+}
+  

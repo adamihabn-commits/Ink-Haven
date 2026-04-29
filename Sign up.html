@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+  <link rel="icon" type="images/png" href="images/favicon.png">
+  <link rel="stylesheet" href="change-password.css" />
+</head>
+<body>
+  <header>
+   <a href="#"class="Logo">INK HAVEN</a>
+        <nav class="navigation">
+            <a href="Ink Haven Library.html">Home</a>
+            <a href="login.html"> Login</a>
+            <a href="change-password.html">Change Password</a>
+            <a href="forget.html">Forget Password</a>
+             
+        </nav>
+  </header>
+  <main>
+    <h1 class="page-title">Create a New Account</h1>
+    <div class="two-col">
+      <div class="col card">
+        <h2>Fill in Your Details</h2>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="regFirstName">First Name</label>
+            <input
+              type="text"
+              id="regFirstName"
+              name="first_name"
+              placeholder="tasneem"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regLastName">Last Name</label>
+            <input
+              type="text"
+              id="regLastName"
+              name="last_name"
+              placeholder="walaa"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email Address</label>
+            <input
+              type="email"
+              id="regEmail"
+              name="email"
+              placeholder="tasneem@gmail.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regPhone">Phone Number</label>
+            <input
+              type="tel"
+              id="regPhone"
+              name="phone"
+              placeholder="+201286523642"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regDob">Date of Birth</label>
+            <input
+              type="date"
+              id="regDob"
+              name="dob"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regMembership">Subscription</label>
+            <select id="regMembership" name="membership">
+              <option value=""> Subscription Box </option>
+              <option value="150"> (150EGP/Weekly)</option>
+              <option value="300">(300EGP/monthly)</option>
+              <option value="1700"> (1700EGP/Yearly)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="regPassword">Password</label>
+            <input
+              type="password"
+              id="regPassword"
+              name="password"
+              placeholder="At least 8 characters"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regConfirm">Confirm Password</label>
+            <input
+              type="password"
+              id="regConfirm"
+              name="confirm_password"
+              placeholder="Repeat your password"
+              required
+            />
+          </div>
+          <div class="form-group checkbox-row">
+            <input type="checkbox" id="agreeTerms" name="agree" required />
+            <label for="agreeTerms">I agree to the club's rule</label>
+          </div>
+          <input type="submit" value="Create Account" class="btn" />
+          <a href="login.html" class="btn-outline">Already a member?</a>
+        </form>
+      </div>
+      
+    </div>
+  </main>
+</body>
+</html>

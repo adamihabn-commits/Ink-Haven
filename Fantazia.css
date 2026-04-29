@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+ 
+ *{ font-family: "poppins", sans-serif;
+  margin :0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior: smooth;
+}
+ .title{
+    display: flex;
+    justify-content: center;
+    color: #213C51;
+    font-size:2.2em ;
+    font-weight: 800;
+    margin-bottom: 30px;
+ }
+.content{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card{
+    background-color:#fff;
+    width:250px;
+    box-shadow: 0 5px 25px #DDAED3;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition:0.3s;
+    cursor: pointer;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.info h3{
+    color:#213C51;
+    margin:10px 0;
+    font-size:1.2em;
+}
+
+.Books{
+    background-color: #000016;
+}
+.Books .content{
+    margin-top: 30px;
+    color: #47090a;
+}
+.Books-card{
+    background-color: #fff;
+    border: 1px solid #fff;
+    min-height: 14em;
+    width: 23em;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 20px;
+    transition: 0.7s ease ;   
+}
+.Books-card:hover{
+transform: scale(1.1);
+}
+.Books-card:hover .Books-image{
+    opacity: 0.9;
+}
+.Books-image img{
+    width: 100%;
+}
+.Books-info{
+    padding: 1em;
+}
+.Books-category{
+    font-size: 0.8 em;
+    color: #000;
+}
+.Books-title{
+
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-top: 10px;
+}
+.more-details{
+    text-decoration: none;
+    color:#cf669b;
+}
+.more-details:hover{
+    color: #cf669b;
+} 
+.contact .icon{
+  font-size: 4.5em;
+}
+
+.contact .info h3{
+  color:#000000;
+}
+
+.contact .info p {
+  font-size: 1.5em;
+}
